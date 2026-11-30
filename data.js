@@ -192,7 +192,7 @@ const CHAMADAS = [
   {
     id: "rpp-imperialismo", tipo: "dossie", escopo: "nacional",
     periodico: "Revista de Políticas Públicas", instituicao: "UFMA", pais: "Brasil",
-    areas: ["Políticas Públicas", "Ciências Sociais"], qualis: "A1", qualisNota: QFE, apc: "Sem taxa informada",
+    areas: ["Interdisciplinar", "Políticas Públicas", "Ciências Sociais"], qualis: "A1", qualisNota: QFE, apc: "Sem taxa informada",
     titulo: "Imperialismo, geopolítica e soberania na América Latina: internacionalismo e solidariedade entre os povos como estratégias de resistência",
     organizacao: "Comissão Editorial da RPP (PPG em Políticas Públicas/UFMA)",
     sintese: "Artigos e ensaios inéditos sobre imperialismo, geopolítica e soberania latino-americana, com internacionalismo e solidariedade entre os povos como estratégias de resistência.",
@@ -357,7 +357,7 @@ const CHAMADAS = [
   {
     id: "inclusao-social-arquivos", tipo: "dossie", escopo: "nacional",
     periodico: "Inclusão Social", instituicao: "IBICT", pais: "Brasil",
-    areas: ["Ciência da informação", "Ciências Sociais"], qualis: "A3", qualisNota: QFE, apc: "Sem taxa informada",
+    areas: ["Interdisciplinar", "Ciência da informação", "Ciências Sociais"], qualis: "A3", qualisNota: QFE, apc: "Sem taxa informada",
     titulo: "Arquivos comunitários: vozes por justiça social e epistêmica",
     organizacao: "Ver chamada",
     sintese: "Arquivos comunitários como espaços de justiça social e epistêmica.",
@@ -423,7 +423,7 @@ const CHAMADAS = [
   {
     id: "comueduc-ia", tipo: "dossie", escopo: "nacional",
     periodico: "Comunicação & Educação", instituicao: "USP (ECA)", pais: "Brasil",
-    areas: ["Educação", "Comunicação", "Tecnologias"], qualis: "A4", qualisNota: QFE, apc: "Sem taxa informada",
+    areas: ["Interdisciplinar", "Educação", "Comunicação", "Tecnologias"], qualis: "A4", qualisNota: QFE, apc: "Sem taxa informada",
     titulo: "Inteligência artificial e educação: abordagens críticas, tensões e alternativas",
     organizacao: "Equipes editoriais de Comunicação & Educação (USP) e Hipertextos (UBA, UNLP e Univ. Maimónides)",
     sintese: "Trabalhos críticos sobre IA e educação dentro e fora das instituições, em cinco eixos: teorias críticas da IA; regulação, políticas e ética; IA em contextos formais, não formais e informais; letramento midiático e algorítmico; usos alternativos (não comerciais, não LLM).",
@@ -522,7 +522,7 @@ const CHAMADAS = [
   {
     id: "nos-imaginario", tipo: "dossie", escopo: "nacional",
     periodico: "Novos Olhares Sociais", instituicao: "UFRB", pais: "Brasil",
-    areas: ["Ciências Sociais"], qualis: null, apc: "Sem taxa informada",
+    areas: ["Interdisciplinar", "Ciências Sociais"], qualis: null, apc: "Sem taxa informada",
     titulo: "Tendências do imaginário social no século XXI frente à conjuntura de crises políticas e climáticas",
     organizacao: "Bruna Mariz Bataglia Ferreira e Marianne Silva Rocha (NETSAL-IESP-UERJ); Daniel Ferreira (IFCS-UFRJ)",
     sintese: "Trabalhos teóricos e empíricos sobre imaginário social: fundamentos e críticas, imaginários políticos e urbanos, movimentos sociais e imaginários moldados por crises políticas e climáticas.",
@@ -573,6 +573,52 @@ const CHAMADAS = [
     criterios: "Janela curta: 17 a 31 de julho de 2027.",
     abertura: "2027-07-17", prazo: "2027-07-31", publicacao: "Junho de 2028", idiomas: "Português, espanhol, inglês",
     link: "https://rhhj.anpuh.org/RHHJ", fonte: FONTE_UARM, verificado: "2026-11-26"
+  },
+
+  // ───────────── INTERDISCIPLINARES (incluídos em 30/11/2026) ─────────────
+  {
+    id: "remhu-diasporas", tipo: "dossie", escopo: "nacional",
+    periodico: "REMHU – Revista Interdisciplinar da Mobilidade Humana", instituicao: "CSEM", pais: "Brasil",
+    areas: ["Interdisciplinar", "Migrações", "Relações étnico-raciais"], qualis: null, apc: "Sem taxa informada",
+    titulo: "Diásporas africanas contemporâneas: mobilidades transnacionais e relacionalidades",
+    organizacao: "Andréa Lobo (UnB) e Claudio Furtado (UniCV, Cabo Verde)",
+    sintese: "Diásporas africanas vistas pelas relações que sustentam a mobilidade transnacional: vínculos, práticas e negociações. Destaca gênero, famílias, cuidado e infâncias, e aceita rotas atlânticas, mediterrâneas, intracontinentais e Sul-Sul.",
+    criterios: "Volume 35 (2027), em publicação contínua. O caráter interdisciplinar é parte do escopo da revista.",
+    abertura: "2026-10-01", prazo: "2027-05-31", publicacao: "2027 (publicação contínua)", idiomas: "Português, inglês, espanhol, francês, italiano",
+    link: "http://remhu.csem.org.br/index.php/remhu/announcement/view/56", fonte: "Página da revista", verificado: "2026-11-30"
+  },
+  {
+    id: "remhu-politicas-migratorias", tipo: "dossie", escopo: "nacional",
+    periodico: "REMHU – Revista Interdisciplinar da Mobilidade Humana", instituicao: "CSEM", pais: "Brasil",
+    areas: ["Interdisciplinar", "Migrações", "Direitos humanos"], qualis: null, apc: "Sem taxa informada",
+    titulo: "Políticas e legislações migratórias contemporâneas: entre securitização e garantia de direitos",
+    organizacao: "Não informada no anúncio",
+    sintese: "O endurecimento das políticas migratórias no Norte e no Sul Global: erosão do refúgio e do asilo, racialização e criminalização da solidariedade. Valoriza a perspectiva das pessoas migrantes e as práticas de resistência.",
+    criterios: "Volume 35 (2027), em publicação contínua.",
+    abertura: "2026-10-01", prazo: "2027-04-30", publicacao: "2027 (publicação contínua)", idiomas: "Português, inglês, espanhol, francês, italiano",
+    link: "http://remhu.csem.org.br/index.php/remhu/announcement/view/56", fonte: "Página da revista", verificado: "2026-11-30"
+  },
+  {
+    id: "tel-historia-intelectual", tipo: "dossie", escopo: "nacional",
+    periodico: "Revista Tempo, Espaço e Linguagem", instituicao: "UEPG", pais: "Brasil",
+    areas: ["Interdisciplinar", "História"], qualis: null, apc: "Sem taxa informada",
+    titulo: "História intelectual: debates teórico-metodológicos na contemporaneidade",
+    organizacao: "Ana Caroline Matias Alencar (PUC-Rio) e Lays Corrêa da Silva (UFF)",
+    sintese: "Debates teóricos e metodológicos da história intelectual hoje.",
+    criterios: "A revista também recebe artigos livres, ensaios e resenhas em fluxo contínuo.",
+    abertura: null, prazo: "2027-02-10", publicacao: "n. 1 (jan.–jun. 2027)", idiomas: "Português, inglês, espanhol",
+    link: "https://revistas.uepg.br/index.php/tel/en/announcement/view/687", fonte: "Página da revista", verificado: "2026-11-30"
+  },
+  {
+    id: "hdt-migracao-colonialidade", tipo: "dossie", escopo: "nacional",
+    periodico: "História: Debates e Tendências", instituicao: "UPF", pais: "Brasil",
+    areas: ["Interdisciplinar", "História", "Migrações"], qualis: null, apc: "Sem taxa informada",
+    titulo: "Migração, colonialidade e interseccionalidades",
+    organizacao: "Ver chamada",
+    sintese: "Reflexões a partir da pesquisa acadêmica sobre processos migratórios vividos por grupos em situação de vulnerabilidade, em qualquer parte do mundo.",
+    criterios: "Volume 27, n. 1 (2027).",
+    abertura: null, prazo: "2027-03-15", publicacao: "Abril/maio de 2027", idiomas: "Ver normas da revista",
+    link: "https://ojs.upf.br/index.php/rhdt/en/announcement", fonte: "Página da revista", verificado: "2026-11-30"
   },
 
   // ───────────── INTERNACIONAIS ─────────────
