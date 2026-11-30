@@ -5,7 +5,7 @@
 // sintese, criterios, abertura, prazo (AAAA-MM-DD ou null = fluxo contínuo), prazoNota,
 // publicacao, idiomas, link, fonte, verificado
 
-const ATUALIZADO_EM = "2026-11-26";
+const ATUALIZADO_EM = "2026-11-30";
 
 const FONTE_FE = "Lista 'Revistas com chamadas abertas' da FE/Unicamp (nov. 2026), conferida com a página da revista quando possível";
 const FONTE_UARM = "Guia de convocatórias da Universidad Antonio Ruiz de Montoya (atualizado em 04/11/2026)";
@@ -795,6 +795,72 @@ const CHAMADAS = [
     criterios: "Artigos de pesquisa e clínicos com 5.000 a 8.000 palavras; também textos reflexivos curtos.",
     abertura: null, prazo: "2027-03-10", prazoNota: "A página traz 10 e 14 de março; use a data mais cedo.", idiomas: "Inglês",
     link: "https://think.taylorandfrancis.com/special_issues/beginnings-and-endings/", fonte: "Página da Taylor & Francis", verificado: "2026-11-26"
+  },
+  {
+    id: "tips-redes-psicologicas", tipo: "special", escopo: "internacional",
+    periodico: "Translational Issues in Psychological Science", instituicao: "American Psychological Association (APA)", pais: "EUA",
+    areas: ["Psicologia", "Métodos em Psicologia"], qualis: null, apc: "Ver política da revista",
+    titulo: "Psychological networks: From theory to human behavior",
+    organizacao: "Ver chamada",
+    sintese: "Número sobre modelos de redes psicológicas, da formulação teórica às aplicações no estudo do comportamento humano.",
+    criterios: "Submissão direta de manuscritos pelo sistema da APA; conferir normas e formato na chamada.",
+    abertura: null, prazo: "2027-01-13", idiomas: "Inglês",
+    link: "https://www.apa.org/pubs/journals/tps/psychological-networks", fonte: "Lista de chamadas da APA Journals (atualizada em nov. 2026)", verificado: "2026-11-30"
+  },
+  {
+    id: "tips-estilo-vida", tipo: "special", escopo: "internacional",
+    periodico: "Translational Issues in Psychological Science", instituicao: "American Psychological Association (APA)", pais: "EUA",
+    areas: ["Psicologia", "Psicologia da saúde"], qualis: null, apc: "Ver política da revista",
+    titulo: "Lifestyle behaviors and psychological outcomes",
+    organizacao: "Ver chamada",
+    sintese: "Relações entre comportamentos de estilo de vida (sono, atividade física, alimentação, uso de telas etc.) e desfechos psicológicos, com foco translacional.",
+    criterios: "Submissão direta de manuscritos pelo sistema da APA; conferir normas e formato na chamada.",
+    abertura: null, prazo: "2027-01-13", idiomas: "Inglês",
+    link: "https://www.apa.org/pubs/journals/tps/lifestyle-behaviors-psychological-outcomes", fonte: "Lista de chamadas da APA Journals (atualizada em nov. 2026)", verificado: "2026-11-30"
+  },
+  {
+    id: "jsp-resiliencia-escolas", tipo: "special", escopo: "internacional",
+    periodico: "Journal of School Psychology", instituicao: "Elsevier / Society for the Study of School Psychology", pais: "EUA",
+    areas: ["Psicologia escolar", "Psicologia do desenvolvimento", "Educação"], qualis: null, apc: "Ver política da revista",
+    titulo: "Resilience in Schools from Multisystem Perspectives",
+    organizacao: "Ann Masten, Sarah Gillespie e Andy Garbacz",
+    sintese: "O papel dos sistemas educacionais na promoção da resiliência de crianças e comunidades expostas a riscos complexos e simultâneos.",
+    criterios: "Submissão pelo sistema da Elsevier, indicando a special issue; conferir tipos de artigo aceitos na chamada.",
+    abertura: null, prazo: "2027-02-28", idiomas: "Inglês",
+    link: "https://www.sciencedirect.com/special-issue/335663/resilience-in-schools-from-multisystem-perspectives", fonte: "Página de special issues da revista (ScienceDirect)", verificado: "2026-11-30"
+  },
+  {
+    id: "cfp-familias-tmg", tipo: "special", escopo: "internacional",
+    periodico: "Couple and Family Psychology: Research and Practice", instituicao: "American Psychological Association (APA)", pais: "EUA",
+    areas: ["Psicologia", "Psicologia clínica", "Família"], qualis: null, apc: "Ver política da revista",
+    titulo: "Opportunities for mental health professionals to support families navigating serious mental illness",
+    organizacao: "Ver chamada",
+    sintese: "Como profissionais de saúde mental podem apoiar famílias que convivem com transtornos mentais graves: intervenções, serviços e prática clínica.",
+    criterios: "Submissão direta de manuscritos pelo sistema da APA.",
+    abertura: null, prazo: "2027-03-01", idiomas: "Inglês",
+    link: "https://www.apa.org/pubs/journals/cfp/opportunities-families-navigating-serious-mental-illness", fonte: "Lista de chamadas da APA Journals (atualizada em nov. 2026)", verificado: "2026-11-30"
+  },
+  {
+    id: "vio-suicidio", tipo: "special", escopo: "internacional",
+    periodico: "Psychology of Violence", instituicao: "American Psychological Association (APA)", pais: "EUA",
+    areas: ["Psicologia", "Saúde mental"], qualis: null, apc: "Ver política da revista",
+    titulo: "Suicide and self-harm",
+    organizacao: "Ver chamada",
+    sintese: "Número temático sobre suicídio e autolesão na interface com o estudo da violência.",
+    criterios: "Primeiro se envia uma proposta; os autores convidados submetem o artigo completo até 30/09/2027.",
+    abertura: null, prazo: "2027-03-15", prazoNota: "Prazo da proposta; artigo completo só para convidados, até 30/09/2027.", idiomas: "Inglês",
+    link: "https://www.apa.org/pubs/journals/vio/suicide-self-harm", fonte: "Lista de chamadas da APA Journals (atualizada em nov. 2026)", verificado: "2026-11-30"
+  },
+  {
+    id: "csp-formacao-supervisao", tipo: "special", escopo: "internacional",
+    periodico: "Contemporary School Psychology", instituicao: "Springer / California Association of School Psychologists", pais: "EUA",
+    areas: ["Psicologia escolar", "Formação profissional"], qualis: null, apc: "Ver política da revista",
+    titulo: "Contemporary Challenges and Emerging Directions in School Psychology Training and Supervision",
+    organizacao: "Ver chamada",
+    sintese: "Desafios atuais e novos caminhos na formação e na supervisão de psicólogos escolares.",
+    criterios: "A coleção menciona envio de resumo para consideração; confira na página se há etapa prévia antes do artigo completo.",
+    abertura: null, prazo: "2027-04-01", idiomas: "Inglês",
+    link: "https://link.springer.com/collections/bfbcefjfgh", fonte: "Página de coleções da revista (Springer)", verificado: "2026-11-30"
   },
   {
     id: "ijad-agencia", tipo: "special", escopo: "internacional",
