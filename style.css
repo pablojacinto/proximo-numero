@@ -235,13 +235,13 @@ dialog::backdrop { background: rgba(15,22,48,.5); }
 /* quem idealizou */
 .autor { padding-bottom: 56px; }
 .autor-card { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 32px; align-items: start; background: var(--folha); border-radius: var(--r-card); padding: 32px; border-top: 10px solid var(--amarelo); }
-.autor-mono { width: 180px; height: 180px; border-radius: 28px; display: grid; grid-template-columns: 1fr 1fr; overflow: hidden; position: relative; }
-.autor-mono::before { content: ""; position: absolute; inset: 0; background:
+.autor-mono { width: 180px; aspect-ratio: 3 / 4; position: relative; margin: 6px 0 0 6px; }
+.autor-mono::before { content: ""; position: absolute; inset: 0; transform: translate(-6px, -6px); border-radius: 22px; background:
   linear-gradient(var(--azul), var(--azul)) 0 0 / 50% 50% no-repeat,
   linear-gradient(var(--amarelo), var(--amarelo)) 100% 0 / 50% 50% no-repeat,
   linear-gradient(var(--verde), var(--verde)) 0 100% / 50% 50% no-repeat,
   linear-gradient(var(--coral), var(--coral)) 100% 100% / 50% 50% no-repeat; }
-.autor-mono img { position: absolute; inset: 12px; width: calc(100% - 24px); height: calc(100% - 24px); border-radius: 50%; object-fit: cover; border: 4px solid #fff; }
+.autor-mono img { position: relative; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 20%; border-radius: 18px; transform: translate(6px, 6px); }
 .autor-rot { margin: 0 0 4px; font-weight: 700; color: var(--azul); }
 .autor h2 { font-size: 1.8rem; font-weight: 800; letter-spacing: -.02em; margin: 0 0 12px; line-height: 1.15; }
 .autor-texto p { margin: 0 0 12px; color: var(--tinta-2); max-width: 72ch; }
@@ -253,6 +253,5 @@ dialog::backdrop { background: rgba(15,22,48,.5); }
 .rodape a { color: #fff; }
 @media (max-width: 700px) {
   .autor-card { grid-template-columns: 1fr; padding: 24px; gap: 20px; }
-  .autor-mono { width: 112px; height: 112px; border-radius: 22px; }
-  .autor-mono img { inset: 8px; width: calc(100% - 16px); height: calc(100% - 16px); }
+  .autor-mono { width: 132px; }
 }
