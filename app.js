@@ -248,7 +248,7 @@
     set("t-liv", abertas.filter((c) => c._tipoGrupo === "livro").length);
     document.querySelectorAll("[data-atalho]").forEach((b) => b.addEventListener("click", () => atalho(b.dataset.atalho)));
     const [a, m, d] = ATUALIZADO_EM.split("-");
-    $("#atualizacao").innerHTML = `<strong>Última atualização: ${d}/${m}/${a}.</strong> A lista é revisada toda segunda-feira, e cada chamada é conferida na página oficial uma vez por mês.`;
+    $("#atualizacao").innerHTML = `<strong>Última atualização: ${d}/${m}/${a}.</strong> A cada três semanas a lista é revisada, as chamadas são conferidas na página oficial e novas chamadas são incluídas.`;
   }
 
   // ── Ficha (#/chamada/id) ──
